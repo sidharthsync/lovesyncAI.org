@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveSync AI - Relationship Counseling & Compatibility Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i>
+                <span>LoveSync AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#compatibility" class="nav-link">Compatibility Test</a></li>
+                <li><a href="#counseling" class="nav-link">AI Counseling</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Discover Your Real Communication 
+                    <span class="gradient-text">Compatibility</span> 
+                    with Brutal Honesty
+                </h1>
+                <p class="hero-description">
+                    No fake hope, no inflated scores. Get the truth about how well you and your partner 
+                    actually communicate. Our AI analyzes 20 key communication patterns to give you 
+                    brutally honest results and actionable advice.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('compatibility')">
+                        <i class="fas fa-heart"></i>
+                        Test Compatibility
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('counseling')">
+                        <i class="fas fa-comments"></i>
+                        Get Counseling
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-hearts">
+                    <i class="fas fa-heart heart-1"></i>
+                    <i class="fas fa-heart heart-2"></i>
+                    <i class="fas fa-heart heart-3"></i>
+                </div>
+                <div class="ai-illustration">
+                    <i class="fas fa-robot"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose LoveSync AI?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Advanced machine learning algorithms analyze personality traits, values, and communication patterns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Compatibility Score</h3>
+                    <p>Get detailed compatibility percentages across different relationship dimensions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Professional Guidance</h3>
+                    <p>Receive personalized counseling advice based on proven relationship psychology.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Private</h3>
+                    <p>Your data is encrypted and secure. Complete anonymity guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compatibility Test Section -->
+    <section id="compatibility" class="compatibility-section">
+        <div class="container">
+            <h2 class="section-title">Communication Compatibility Analysis</h2>
+            <p class="section-subtitle">20 brutally honest questions about how you and your partner communicate - no sugar coating, just real results</p>
+            
+            <div class="compatibility-container">
+                <div class="test-form" id="compatibilityForm">
+                    <div class="form-step active" data-step="1">
+                        <h3>Basic Information</h3>
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="person1Name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label>Partner's Name</label>
+                            <input type="text" id="person2Name" placeholder="Enter partner's name">
+                        </div>
+                        <div class="form-group">
+                            <label>How long have you been together?</label>
+                            <select id="relationshipLength">
+                                <option value="">Select duration</option>
+                                <option value="new">Less than 6 months</option>
+                                <option value="medium">6 months - 2 years</option>
+                                <option value="long">2+ years</option>
+                                <option value="married">Married/Long-term committed</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-step" data-step="2">
+                        <h3>Communication Patterns - Part 1</h3>
+                        <p style="text-align: center; color: #666; font-style: italic;">Questions will appear after you select your relationship length above.</p>
+                    </div>
+
+                    <div class="form-step" data-step="3">
+                        <h3>Communication Patterns - Part 2</h3>
+                    </div>
+
+                    <div class="form-step" data-step="4">
+                        <h3>Communication Patterns - Part 3</h3>
+                    </div>
+
+                    <div class="form-step" data-step="5">
+                        <h3>Final Communication Questions</h3>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary" id="prevBtn" onclick="changeStep(-1)">Previous</button>
+                        <button type="button" class="btn btn-primary" id="nextBtn" onclick="changeStep(1)">Next</button>
+                        <button type="button" class="btn btn-primary" id="analyzeBtn" onclick="analyzeCompatibility()" style="display: none;">Analyze Compatibility</button>
+                    </div>
+                </div>
+
+                <div class="compatibility-result" id="compatibilityResult" style="display: none;">
+                    <div class="result-header">
+                        <h3>Compatibility Analysis Results</h3>
+                        <div class="compatibility-score">
+                            <div class="score-circle">
+                                <span id="compatibilityPercentage">0</span>%
+                            </div>
+                            <p>Overall Compatibility</p>
+                        </div>
+                    </div>
+                    
+                    <div class="compatibility-breakdown">
+                        <div class="breakdown-item">
+                            <span class="category">Communication</span>
+                            <div class="progress-bar">
+                                <div class="progress" id="communicationScore"></div>
+                            </div>
+                            <span class="percentage" id="communicationPercentage">0%</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="category">Values Alignment</span>
+                            <div class="progress-bar">
+                                <div class="progress" id="valuesScore"></div>
+                            </div>
+                            <span class="percentage" id="valuesPercentage">0%</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="category">Lifestyle Match</span>
+                            <div class="progress-bar">
+                                <div class="progress" id="lifestyleScore"></div>
+                            </div>
+                            <span class="percentage" id="lifestylePercentage">0%</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="category">Future Goals</span>
+                            <div class="progress-bar">
+                                <div class="progress" id="goalsScore"></div>
+                            </div>
+                            <span class="percentage" id="goalsPercentage">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="compatibility-advice">
+                        <h4>AI Recommendations</h4>
+                        <div id="aiAdvice"></div>
+                    </div>
+
+                    <button class="btn btn-secondary" onclick="resetTest()">Take Test Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Counseling Section -->
+    <section id="counseling" class="counseling-section">
+        <div class="container">
+            <h2 class="section-title">AI Relationship Counseling</h2>
+            <p class="section-subtitle">Get personalized advice for your relationship challenges</p>
+            
+            <div class="counseling-container">
+                <div class="chat-interface">
+                    <div class="chat-header">
+                        <div class="ai-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="ai-info">
+                            <h4>Dr. AI Counselor</h4>
+                            <span class="status">Online</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message ai-message">
+                            <div class="message-content">
+                                <p>Hello! I'm your AI relationship counselor. I'm here to help you navigate relationship challenges and provide personalized advice. What would you like to discuss today?</p>
+                            </div>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input">
+                        <input type="text" id="userMessage" placeholder="Type your message here..." onkeypress="handleKeyPress(event)">
+                        <button onclick="sendMessage()">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="counseling-topics">
+                    <h4>Common Topics</h4>
+                    <div class="topic-buttons">
+                        <button class="topic-btn" onclick="selectTopic('communication')">Communication Issues</button>
+                        <button class="topic-btn" onclick="selectTopic('trust')">Trust & Jealousy</button>
+                        <button class="topic-btn" onclick="selectTopic('intimacy')">Intimacy Problems</button>
+                        <button class="topic-btn" onclick="selectTopic('conflict')">Conflict Resolution</button>
+                        <button class="topic-btn" onclick="selectTopic('future')">Future Planning</button>
+                        <button class="topic-btn" onclick="selectTopic('family')">Family Issues</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About LoveSync AI</h2>
+                    <p>LoveSync AI combines cutting-edge artificial intelligence with proven relationship psychology to help couples build stronger, healthier relationships through brutally honest communication analysis.</p>
+                    <p>Our AI counselor is trained on thousands of relationship scenarios and uses evidence-based therapeutic approaches to provide personalized guidance without sugar-coating the truth.</p>
+                    
+                    <div class="developer-info" style="background: rgba(233, 30, 99, 0.1); padding: 1.5rem; border-radius: 10px; margin: 2rem 0; border-left: 4px solid #e91e63;">
+                        <h3 style="color: #e91e63; margin-bottom: 1rem;">
+                            <i class="fas fa-code"></i> Meet the Developer
+                        </h3>
+                        <p style="font-size: 1.1rem; font-weight: 500; margin-bottom: 0.5rem;">
+                            <strong>Sidharth Verma</strong> - Full Stack Developer & Relationship Tech Innovator
+                        </p>
+                        <p style="font-size: 0.95rem; line-height: 1.6;">
+                            Passionate about using technology to solve real human problems, Sidharth created LoveSync AI to address the gap between traditional relationship counseling and modern dating realities. With expertise in AI development and a deep understanding of communication psychology, he built this platform to provide honest, accessible relationship guidance for the digital age.
+                        </p>
+                        <p style="font-size: 0.9rem; margin-top: 1rem; font-style: italic; color: #666;">
+                            "Relationships shouldn't be guesswork. Technology can help us understand ourselves and our partners better - but only if we're brave enough to face the truth." - Sidharth Verma
+                        </p>
+                    </div>
+                    
+                    <div class="mission-statement" style="margin: 2rem 0;">
+                        <h3 style="color: #333; margin-bottom: 1rem;">Our Mission</h3>
+                        <p>We believe in radical honesty over false hope. Our platform doesn't just tell you what you want to hear - it tells you what you need to know to build genuinely healthy relationships in today's complex dating landscape.</p>
+                    </div>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 id="couplesHelped">0</h3>
+                            <p>Couples Helped</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="testsCompleted">0</h3>
+                            <p>Tests Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="counselingSessions">0</h3>
+                            <p>Counseling Sessions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-heart-pulse"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-heart"></i>
+                        <span>LoveSync AI</span>
+                    </div>
+                    <p>Empowering relationships through AI-powered insights and counseling.</p>
+                    <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 1rem;">
+                        <i class="fas fa-chart-line"></i> 
+                        Live stats updated in real-time
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#compatibility">Compatibility Test</a></li>
+                        <li><a href="#counseling">AI Counseling</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li style="margin-top: 1rem; color: #e91e63; font-weight: 600;">
+                            <i class="fas fa-phone"></i> +91 9805524800
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LoveSync AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
